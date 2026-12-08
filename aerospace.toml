@@ -218,3 +218,41 @@ gaps.outer.right =      0
     alt-shift-j = ['join-with down', 'mode main']
     alt-shift-k = ['join-with up', 'mode main']
     alt-shift-l = ['join-with right', 'mode main']
+
+# Assign applications to workspaces when their windows first appear.
+# See: https://nikitabobko.github.io/AeroSpace/guide#callbacks
+[[on-window-detected]]
+if.app-id = 'com.brave.Browser'
+run = ['move-node-to-workspace B', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.apple.iCal'
+run = ['move-node-to-workspace C', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.apple.mail'
+run = ['move-node-to-workspace E', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.apple.finder'
+run = ['move-node-to-workspace F', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.microsoft.rdc.macos'
+run = ['move-node-to-workspace R', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.tinyspeck.slackmacgap'
+run = ['move-node-to-workspace S', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.mitchellh.ghostty'
+run = ['move-node-to-workspace T', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.apple.Safari'
+run = ['move-node-to-workspace B', 'layout h_accordion']
+
+[[on-window-detected]]
+if.app-id = 'com.apple.Keynote'
+run = ['move-node-to-workspace P', 'layout h_accordion']
